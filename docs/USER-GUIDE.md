@@ -35,7 +35,7 @@ belongs.
 ## Setting it up
 
 You need **LivePremier Plus 0.18.8 or newer**, the first release with the Control API plugin,
-and **Companion 5.0 or newer**.
+and **Companion 5.1 or newer** (5.0 can't load a module built on `@companion-module/base` 2.2).
 
 1. **Install the module.** Download the `.tgz` from the
    [latest release](https://github.com/stoatworks-labs/companion-module-livepremier-plus/releases/latest),
