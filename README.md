@@ -27,12 +27,12 @@ compatibility.
 
 ## Download
 
-**[v0.1.1](https://github.com/stoatworks-labs/companion-module-livepremier-plus/releases/tag/v0.1.1)**
+**[v0.1.2](https://github.com/stoatworks-labs/companion-module-livepremier-plus/releases/tag/v0.1.2)**
 
 This release contains:
 
 - [`companion-module-livepremier-plus-pkg.tgz`](https://github.com/stoatworks-labs/companion-module-livepremier-plus/releases/latest/download/companion-module-livepremier-plus-pkg.tgz) — npm package, 16 KB
-- [`livepremier-plus-0.1.1.tgz`](https://github.com/stoatworks-labs/companion-module-livepremier-plus/releases/download/v0.1.1/livepremier-plus-0.1.1.tgz) — npm package, 16 KB
+- [`livepremier-plus-0.1.2.tgz`](https://github.com/stoatworks-labs/companion-module-livepremier-plus/releases/download/v0.1.2/livepremier-plus-0.1.2.tgz) — npm package, 16 KB
 
 All builds, checksums and release notes: [github.com/stoatworks-labs/companion-module-livepremier-plus/releases](https://github.com/stoatworks-labs/companion-module-livepremier-plus/releases).
 
